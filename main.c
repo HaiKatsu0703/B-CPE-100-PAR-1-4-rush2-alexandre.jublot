@@ -5,11 +5,8 @@
 ** main of rush2
 */
 
-#include <stdio.h>
 #include <unistd.h>
-
 #include "my.h"
-#include <stdlib.h>
 #include "search.h"
 #include "display.h"
 #include "sort.h"
@@ -30,7 +27,7 @@ void rush(int ac, char **av)
     }
     letters_array[i - 2] = '\0';
     my_strcpy(lang, determine_language(letters_array, frequency_letters, lang));
-    display(letters_array, nb_letters, frequency_letters, language);
+    display(letters_array, nb_letters, frequency_letters, lang);
 }
 
 int main(int ac, char **av)

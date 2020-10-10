@@ -6,10 +6,8 @@
 */
 
 #include "my.h"
-#include <stdlib.h>
 #include "structs.h"
 #include "sort.h"
-#include "my_macro_abs.h"
 
 float my_abs(float value)
 {
