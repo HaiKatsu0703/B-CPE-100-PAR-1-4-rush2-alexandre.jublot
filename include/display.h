@@ -1,6 +1,9 @@
-//
-// Created by ajublot on 10/9/20.
-//
+/*
+** EPITECH PROJECT, 2020
+** display.h
+** File description:
+** search functions for rush2
+*/
 
 #ifndef RUSH_2_DISPLAY_H
 #define RUSH_2_DISPLAY_H

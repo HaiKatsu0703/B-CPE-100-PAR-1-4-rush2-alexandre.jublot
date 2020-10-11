@@ -1,7 +1,9 @@
-//
-// Created by ajublot on 10/10/20.
-//
-
+/*
+** EPITECH PROJECT, 2020
+** search.c
+** File description:
+** search functions for rush2
+*/
 #ifndef RUSH_2_SORT_H
 #define RUSH_2_SORT_H
 

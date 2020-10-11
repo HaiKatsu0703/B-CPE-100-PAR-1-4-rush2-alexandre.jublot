@@ -7,9 +7,13 @@
 
 #include <criterion/criterion.h>
 
-float search_frequency(float nb_letter, float length);
+float search_letter(char *str, char letter);
 
 Test(search_letter , reverse_a_string)
 {
-    cr_assert_eq(search_frequency(5, 20), 25.0);
+char test[] = "Ah bah ca Alors";
+int retour = search_letter(test, 'A');
+printf("retour : %d \n", retour);
+cr_assert_eq(retour, 2);
 }
+
